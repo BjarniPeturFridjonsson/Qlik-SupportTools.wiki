@@ -10,4 +10,7 @@
 * Proxy, Firewall and Network configuration
 * Installed services and programs.
 
-For more detailed information look at the demo [QlikSenseLogCollectorOutput.zip](https://github.com/BjarniPeturFridjonsson/Qlik-SupportTools) in the root of the project
+The example output exists here: [QlikSenseLogCollectorOutput.zip](https://github.com/BjarniPeturFridjonsson/Qlik-SupportTools) in the root of the project
+
+For more detailed information about what and how we collect Qlik Sense information see [[QSLC Collectors|Qlik Sense Collectors]]
+
