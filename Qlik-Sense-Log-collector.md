@@ -9,3 +9,5 @@
 * Certificates information
 * Proxy, Firewall and Network configuration
 * Installed services and programs.
+
+For more detailed information look at the demo QlikSenseLogCollectorOutput.zip in the root of the project
