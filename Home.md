@@ -5,3 +5,5 @@
 Regards from the Qlik Support team
 
 [Qlik Sense Log Collector](Qlik-Sense-Log-collector)
+
+[Qlik View Log Collector](QlikView-Log-collector)
