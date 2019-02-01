@@ -1,10 +1,15 @@
 ## Qlik Sense Log Collectors
 
 
-a.	cmdLine
-b.	WindowsEvent logs
-c.	Wmi Collector
-d.	Configuration collector
-e.	Connectors logs collector
-f.	NPrintingCollector 
-g.	Sense Api Collector
+* Command Line Collector Code is 
+Qlik-SupportTools/Code/FreyrCollectorCommon/Collectors/CmdLineAgents.cs
+      
+* WindowsEvent logs
+* Wmi Collector
+* Configuration collector
+### Connectors logs collector
+bla bla 
+for more info Qlik-SupportTools/Code/FreyrCollectorCommon/Collectors/CmdLineAgents.cs
+
+NPrintingCollector 
+Sense Api Collector
