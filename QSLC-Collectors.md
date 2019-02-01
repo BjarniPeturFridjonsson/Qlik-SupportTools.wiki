@@ -7,4 +7,4 @@
 * [Wmi Collector](https://github.com/BjarniPeturFridjonsson/Qlik-SupportTools/blob/master/Code/FreyrCollectorCommon/Collectors/WmiCollector.cs)
 * [Api Collector ](https://github.com/BjarniPeturFridjonsson/Qlik-SupportTools/blob/master/Code/FreyrQvLogCollector/Collectors/ApiCollector.cs) 
 * [Configuration Collector](https://github.com/BjarniPeturFridjonsson/Qlik-SupportTools/blob/master/Code/FreyrQvLogCollector/Collectors/ConfigurationCollector.cs)
-* [logs collector](https://github.com/BjarniPeturFridjonsson/Qlik-SupportTools/blob/master/Code/FreyrQvLogCollector/Collectors/QvLogFileCollector.cs)
+* [Logs collector](https://github.com/BjarniPeturFridjonsson/Qlik-SupportTools/blob/master/Code/FreyrQvLogCollector/Collectors/QvLogFileCollector.cs)
