@@ -11,6 +11,6 @@ Qlik-SupportTools/Code/FreyrCollectorCommon/Collectors/CmdLineAgents.cs
 bla bla 
 for more info Qlik-SupportTools/Code/FreyrCollectorCommon/Collectors/CmdLineAgents.cs
 ### NPrintingCollector 
-see [NPrintin Collector code](Qlik-SupportTools/Code/FreyrCollectorCommon/Collectors/CmdLineAgents.cs)
+see [NPrintin Collector code](https://github.com/BjarniPeturFridjonsson/Qlik-SupportTools/blob/master/Code/FreyrCollectorCommon/Collectors/CmdLineAgents.cs)
 
 Sense Api Collector
