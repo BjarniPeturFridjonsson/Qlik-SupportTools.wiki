@@ -12,5 +12,5 @@
 
 The example output exists here: [QlikSenseLogCollectorOutput.zip](https://github.com/BjarniPeturFridjonsson/Qlik-SupportTools) in the root of the project
 
-For more detailed information about what and how we collect Qlik Sense information see [[QSLC Collectors|Qlik Sense Collectors]]
+For more detailed information about what and how we collect Qlik Sense information see [[Qlik Sense Collectors|QSLC Collectors]]
 
