@@ -1,8 +1,11 @@
 The settings can use the proxy settings described elsewhere.
 
-For running the sense offline with both monitors.
+For running the sense offline with both monitors you can use this setting. https://github.com/BjarniPeturFridjonsson/Qlik-SupportTools/blob/master/Code/Tools/Gjallarhorn/Gjallarhorn/SettingsProdSenseOffline.xml
 
-https://github.com/BjarniPeturFridjonsson/Qlik-SupportTools/blob/master/Code/Tools/Gjallarhorn/Gjallarhorn/SettingsProdSenseOffline.xml
+For posting notifications to a url you can use. 
+https://github.com/BjarniPeturFridjonsson/Qlik-SupportTools/blob/master/Code/Tools/Gjallarhorn/Gjallarhorn/SettingsProdSense.xml
+
+### Explanation
 
 The Post notifier is the notifier to send notifications to a http endpoint and httpPost.alert.url is the url for the post.
 
